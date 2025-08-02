@@ -82,7 +82,7 @@ npm run dev
 7. **Export**: Click the "Export Video" button to download your final video
 
 ## Project Structure
- -- to be updated --
+ -- to be updated
 
 ## Available Scripts
 
