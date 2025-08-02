@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Play, Pause, Download, Settings, Plus, Trash2, Search, Eye } from 'lucide-react';
+import { Play, Pause, Download, Settings, Plus, Search, Eye } from 'lucide-react';
 import { sampleTemplates } from '../data/sampleTemplates';
 import { Template, VideoSegment } from '../types/template';
 import { TemplateSelector } from '../components/TemplateSelector/TemplateSelector';
@@ -10,7 +10,6 @@ import { Timeline } from '../components/Timeline/Timeline';
 import { TemplatePreview } from '../components/TemplatePreview/TemplatePreview';
 
 export default function Home() {
-  const [selectedTemplates, setSelectedTemplates] = useState<Template[]>([]);
   const [videoSegments, setVideoSegments] = useState<VideoSegment[]>([]);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
